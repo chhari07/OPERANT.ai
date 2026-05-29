@@ -2,7 +2,8 @@
 # OPERANT.ai
 Why Thousands of Ops Teams Choose OPERANT.ai for Their Agentic Pipelines From pristine real-time data syncs to cultural automation hubs, we make deploying autonomous systems easier, safer, and infinitely scalable with expert-crafted prompt models.
 
-<img width="1905" height="961" alt="Screenshot from 2026-05-29 22-36-16" src="https://github.com/user-attachments/assets/c97d332e-8e26-4f6f-af4a-6fb8ab8d0bfa" />
+<img width="1905" height="1042" alt="image" src="https://github.com/user-attachments/assets/6e9d777b-5213-4fd2-a56a-3ab21f915691" />
+
 https://github.com/user-attachments/assets/8df0e9dc-d8d2-471d-a933-702890ede926
 <img width="1905" height="961" alt="Screenshot from 2026-05-29 22-37-00" src="https://github.com/user-attachments/assets/8498598e-5e5b-4859-bc6b-b3498a97b689" />
 <img width="1859" height="827" alt="Screenshot from 2026-05-29 20-31-01" src="https://github.com/user-attachments/assets/ef36a4b1-ba12-419e-895f-4be4b8bdb73b" />
