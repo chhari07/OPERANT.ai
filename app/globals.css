@@ -1,0 +1,128 @@
+@import 'tailwindcss';
+@import 'tw-animate-css';
+
+@custom-variant dark (&:is(.dark *));
+
+:root {
+  /* Premium Minimal Light UI (Inspired by the landing page theme) */
+  --background: oklch(0.915 0.012 240.0); /* Clean #dae3e6 tone background */
+  --foreground: oklch(0.25 0.02 240.0);    /* Deep charcoal text */
+  
+  --card: oklch(1.0000 0 0);               /* Pure white for floating content layers */
+  --card-foreground: oklch(0.25 0.02 240.0);
+  
+  --popover: oklch(1.0000 0 0);
+  --popover-foreground: oklch(0.25 0.02 240.0);
+  
+  --primary: oklch(0.20 0.02 240.0);       /* Sharp Slate for primary call-to-actions */
+  --primary-foreground: oklch(1.0000 0 0);
+  
+  --secondary: oklch(0.96 0.01 240.0);     /* Soft slate buttons and structural frames */
+  --secondary-foreground: oklch(0.25 0.02 240.0);
+  
+  --muted: oklch(0.94 0.01 240.0);
+  --muted-foreground: oklch(0.55 0.02 240.0);
+  
+  --accent: oklch(0.45 0.14 275.0);        /* Intelligent agent indigo tint */
+  --accent-foreground: oklch(1.0000 0 0);
+  
+  --destructive: oklch(0.60 0.18 18.0);
+  --destructive-foreground: oklch(1.0000 0 0);
+  
+  --border: oklch(0.88 0.01 240.0);        /* Subtle line break divider colors */
+  --input: oklch(0.88 0.01 240.0);
+  --ring: oklch(0.20 0.02 240.0);
+  
+  --radius: 0.75rem;                       /* Smooth card border radiuses */
+
+  /* Shadows configuration mapping */
+  --shadow-x: 0px;
+  --shadow-y: 2px;
+  --shadow-blur: 8px;
+  --shadow-spread: 0px;
+  --shadow-opacity: 0.04;
+  --shadow-color: #0c111d;
+}
+
+.dark {
+  /* Premium Dark Ops Theme */
+  --background: oklch(0.14 0.02 240.0);    /* Immersive true-dark background space */
+  --foreground: oklch(0.92 0.01 240.0);    /* Clean high-contrast white readout text */
+  
+  --card: oklch(0.18 0.02 240.0);          /* Distinct, raised system control modules */
+  --card-foreground: oklch(0.92 0.01 240.0);
+  
+  --popover: oklch(0.18 0.02 240.0);
+  --popover-foreground: oklch(0.92 0.01 240.0);
+  
+  --primary: oklch(0.92 0.01 240.0);       /* Bright structural focal components */
+  --primary-foreground: oklch(0.14 0.02 240.0);
+  
+  --secondary: oklch(0.24 0.02 240.0);
+  --secondary-foreground: oklch(0.92 0.01 240.0);
+  
+  --muted: oklch(0.22 0.02 240.0);
+  --muted-foreground: oklch(0.60 0.02 240.0);
+  
+  --accent: oklch(0.55 0.16 275.0);        /* Vivid neon indigo core status link indicators */
+  --accent-foreground: oklch(1.0000 0 0);
+  
+  --destructive: oklch(0.55 0.18 18.0);
+  --destructive-foreground: oklch(1.0000 0 0);
+  
+  --border: oklch(0.26 0.02 240.0);        /* Deep clean boundaries grid framework */
+  --input: oklch(0.26 0.02 240.0);
+  --ring: oklch(0.92 0.01 240.0);
+  
+  --shadow-opacity: 0.40;
+  --shadow-color: #000000;
+}
+
+@theme inline {
+  --font-sans: 'Geist', 'Geist Fallback', sans-serif;
+  --font-mono: 'Geist Mono', 'Geist Mono Fallback', monospace;
+  
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --color-card: var(--card);
+  --color-card-foreground: var(--card-foreground);
+  --color-popover: var(--popover);
+  --color-popover-foreground: var(--popover-foreground);
+  --color-primary: var(--primary);
+  --color-primary-foreground: var(--primary-foreground);
+  --color-secondary: var(--secondary);
+  --color-secondary-foreground: var(--secondary-foreground);
+  --color-muted: var(--muted);
+  --color-muted-foreground: var(--muted-foreground);
+  --color-accent: var(--accent);
+  --color-accent-foreground: var(--accent-foreground);
+  --color-destructive: var(--destructive);
+  --color-destructive-foreground: var(--destructive-foreground);
+  --color-border: var(--border);
+  --color-input: var(--input);
+  --color-ring: var(--ring);
+
+  --radius-sm: calc(var(--radius) - 4px);
+  --radius-md: calc(var(--radius) - 2px);
+  --radius-lg: var(--radius);
+  --radius-xl: calc(var(--radius) + 4px);
+
+  /* Compute custom visual frame drop-shadow structures */
+  --shadow-2xs: var(--shadow-x) var(--shadow-y) color-mix(in srgb, var(--shadow-color) calc(var(--shadow-opacity) * 100%), transparent);
+  --shadow-xs: var(--shadow-x) var(--shadow-y) var(--shadow-blur) var(--shadow-spread) color-mix(in srgb, var(--shadow-color) calc(var(--shadow-opacity) * 100%), transparent);
+  --shadow-sm: var(--shadow-x) var(--shadow-y) calc(var(--shadow-blur) * 1.5) var(--shadow-spread) color-mix(in srgb, var(--shadow-color) calc(var(--shadow-opacity) * 100%), transparent);
+  --shadow-md: calc(var(--shadow-x) * 2) calc(var(--shadow-y) * 2) calc(var(--shadow-blur) * 3) calc(var(--shadow-spread) - 1px) color-mix(in srgb, var(--shadow-color) calc(var(--shadow-opacity) * 100%), transparent);
+  --shadow-lg: calc(var(--shadow-x) * 4) calc(var(--shadow-y) * 4) calc(var(--shadow-blur) * 5) calc(var(--shadow-spread) - 3px) color-mix(in srgb, var(--shadow-color) calc(var(--shadow-opacity) * 100%), transparent);
+  --shadow-xl: calc(var(--shadow-x) * 6) calc(var(--shadow-y) * 6) calc(var(--shadow-blur) * 7) calc(var(--shadow-spread) - 5px) color-mix(in srgb, var(--shadow-color) calc(var(--shadow-opacity) * 100%), transparent);
+  --shadow-2xl: calc(var(--shadow-x) * 8) calc(var(--shadow-y) * 8) calc(max(0px, var(--shadow-blur) * 9 - 8px)) calc(var(--shadow-spread) - 12px) color-mix(in srgb, var(--shadow-color) calc(var(--shadow-opacity) * 250%), transparent);
+  --shadow: var(--shadow-sm);
+}
+
+@layer base {
+  * {
+    @apply border-border outline-ring/40 transition-colors duration-150;
+  }
+  body {
+    @apply bg-background text-foreground tracking-tight selection:bg-primary selection:text-primary-foreground antialiased;
+  }
+}
